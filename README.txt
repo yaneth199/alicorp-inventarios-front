@@ -12,7 +12,7 @@ TECNOLOGÍAS
 
 CREDENCIALES
 Usuario: admin
-Contraseña: admin1234
+Contraseña: Consultar mediante VER_ACCESO.bat
 
 CÓMO ABRIR EN APACHE NETBEANS
 1. Descomprime el ZIP.
