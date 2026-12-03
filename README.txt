@@ -2,7 +2,13 @@
 
 Continuación del proyecto Java original, conforme al informe APF1 entregado. Conserva la estructura Maven/NetBeans, Spring Boot, Thymeleaf y el diseño del panel original. PostgreSQL es la base de datos.
 
+
+CREDENCIALES
+Usuario: admin
+Contraseña: Consultar mediante VER_ACCESO.bat
+
 ## Arranque en Windows con Docker
+
 
 1. Abre Docker Desktop con contenedores Linux.
 2. Extrae todo el ZIP y ejecuta `INICIAR.bat`.
